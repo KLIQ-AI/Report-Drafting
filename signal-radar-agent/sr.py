@@ -8,7 +8,7 @@ never appears in the agent's prompt or transcript. Standard library only.
   sr.py session start
   sr.py session end --pages 23 [--notes "..."] [--warning "LinkedIn said: ..."]
   sr.py signals <file.json | ->            # {"items": [...]}
-  sr.py next [--limit 5]
+  sr.py next                               # leases at most ONE action (server rule)
   sr.py result <action_id> sent|skipped|failed [--text "..."] [--detail "..."]
                 [--connection connected|pending|none] [--in-conversation]
 
@@ -74,8 +74,7 @@ def main(argv: list[str] | None = None) -> None:
     sg = sub.add_parser("signals")
     sg.add_argument("file", help="JSON file with {\"items\": [...]}, or - for stdin")
 
-    n = sub.add_parser("next")
-    n.add_argument("--limit", type=int, default=5)
+    sub.add_parser("next")
 
     r = sub.add_parser("result")
     r.add_argument("action_id")
@@ -99,11 +98,17 @@ def main(argv: list[str] | None = None) -> None:
         payload = json.loads(raw)
         if isinstance(payload, list):
             payload = {"items": payload}
-        if not isinstance(payload.get("items"), list):
+        items = payload.get("items")
+        if not isinstance(items, list):
             sys.exit("signals payload must be {\"items\": [...]}")
-        out = call("POST", "/api/public/agent/signals", payload)
+        # The API takes named people only (anonymous viewers go through the extension) and max 50 per call.
+        named = [i for i in items if (i.get("person") or {}).get("profile_url") and (i.get("person") or {}).get("name")]
+        skipped = len(items) - len(named)
+        batches = [named[k:k + 50] for k in range(0, len(named), 50)] or [[]]
+        results = [call("POST", "/api/public/agent/signals", {"items": b}) for b in batches if b]
+        out = {"ok": True, "batches": results, "skipped_without_profile_url": skipped}
     elif a.cmd == "next":
-        out = call("GET", f"/api/public/agent/outreach/next?limit={max(1, min(a.limit, 20))}")
+        out = call("GET", "/api/public/agent/outreach/next?limit=1")
     else:
         observed = {}
         if a.connection:
