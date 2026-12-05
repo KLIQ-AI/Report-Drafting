@@ -4834,7 +4834,7 @@
   "model_name_norm": "cerapurmaxxzbr703g20",
   "category": null,
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -4861,7 +4861,7 @@
   "confidence": "low",
   "notes": "model name = energy-label document title; may be a gas-variant of an existing model",
   "created_at": "2026-12-05 11:39:37",
-  "updated_at": "2026-12-05 11:39:37"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 129,
@@ -16614,7 +16614,7 @@
   "model_name_norm": "41topgascombi2118",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -16641,7 +16641,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 441,
@@ -18704,7 +18704,7 @@
   "model_name_norm": "modugas28c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -18731,7 +18731,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 496,
@@ -23264,7 +23264,7 @@
   "model_name_norm": "20197877ciaox25clpg",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -23291,7 +23291,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 616,
@@ -23302,7 +23302,7 @@
   "model_name_norm": "20197880start25kislpg",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -23329,7 +23329,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 617,
@@ -23454,7 +23454,7 @@
   "model_name_norm": "7697607wgbc2024illgas",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -23481,7 +23481,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 621,
@@ -24138,7 +24138,7 @@
   "model_name_norm": "morcoivgb30propane",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -24165,7 +24165,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 639,
@@ -26152,7 +26152,7 @@
   "model_name_norm": "termgascondnsii35wkd6120000000xx1c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -26179,7 +26179,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 692,
@@ -26684,7 +26684,7 @@
   "model_name_norm": "defrodcgcomfort25plus2fg202e",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -26711,7 +26711,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 706,
@@ -26760,7 +26760,7 @@
   "model_name_norm": "ecogasprox1826",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -26787,7 +26787,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 708,
@@ -26874,7 +26874,7 @@
   "model_name_norm": "procone25sflussiggas",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -26901,7 +26901,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 711,
@@ -37134,7 +37134,7 @@
   "model_name_norm": "p20cnlaardgastw20b50h",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -37161,7 +37161,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 981,
@@ -39642,7 +39642,7 @@
   "model_name_norm": "termgascondens20pwmwkd4390000000plc",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -39669,7 +39669,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1047,
@@ -42872,7 +42872,7 @@
   "model_name_norm": "41topgascombi2623",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -42899,7 +42899,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1132,
@@ -42910,7 +42910,7 @@
   "model_name_norm": "41topgascombi3228",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -42937,7 +42937,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:29",
-  "updated_at": "2026-12-05 19:43:29"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1133,
@@ -51156,7 +51156,7 @@
   "model_name_norm": "defrodcgcomfort252fg202e",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -51183,7 +51183,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1350,
@@ -54842,7 +54842,7 @@
   "model_name_norm": "defrodcgsmart322fg202e",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -54869,7 +54869,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1447,
@@ -54918,7 +54918,7 @@
   "model_name_norm": "ecogasprox3038",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -54945,7 +54945,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1449,
@@ -64874,7 +64874,7 @@
   "model_name_norm": "p20cbepropaantw20b51b",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -64901,7 +64901,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1711,
@@ -67686,7 +67686,7 @@
   "model_name_norm": "termgascondens25pwmwkd4350000000plc",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -67713,7 +67713,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1785,
@@ -73424,7 +73424,7 @@
   "model_name_norm": "modugas35c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -73451,7 +73451,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 1936,
@@ -78934,7 +78934,7 @@
   "model_name_norm": "morcoseriesiiigb30propane",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -78961,7 +78961,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2081,
@@ -78972,7 +78972,7 @@
   "model_name_norm": "morcoivgb24propane",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -78999,7 +78999,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2082,
@@ -83228,7 +83228,7 @@
   "model_name_norm": "termgascondensii25wkd6100000000xx1c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -83255,7 +83255,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2194,
@@ -83684,7 +83684,7 @@
   "model_name_norm": "ecogas3036",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -83711,7 +83711,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2206,
@@ -83722,7 +83722,7 @@
   "model_name_norm": "ecogas4536",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -83749,7 +83749,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2207,
@@ -91588,7 +91588,7 @@
   "model_name_norm": "ecombionelpg24uk3301445",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -91615,7 +91615,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2414,
@@ -104394,7 +104394,7 @@
   "model_name_norm": "modugas24c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -104421,7 +104421,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2751,
@@ -107396,7 +107396,7 @@
   "model_name_norm": "20187772start25kislpg",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -107423,7 +107423,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2830,
@@ -107776,7 +107776,7 @@
   "model_name_norm": "defrodcgsmart202fg202e",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -107803,7 +107803,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2840,
@@ -107890,7 +107890,7 @@
   "model_name_norm": "defrodcgsmart242fg202e",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -107917,7 +107917,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2843,
@@ -109676,7 +109676,7 @@
   "model_name_norm": "ecogas1824",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -109703,7 +109703,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2890,
@@ -109714,7 +109714,7 @@
   "model_name_norm": "ecogas2428",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -109741,7 +109741,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2891,
@@ -110512,7 +110512,7 @@
   "model_name_norm": "7697608wgbc2024iegas",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -110539,7 +110539,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2912,
@@ -110854,7 +110854,7 @@
   "model_name_norm": "morcoseriesiiigb24propane",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -110881,7 +110881,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2921,
@@ -110892,7 +110892,7 @@
   "model_name_norm": "voguemaxc26pielpg",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -110919,7 +110919,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 2922,
@@ -114806,7 +114806,7 @@
   "model_name_norm": "ecombionelpg30uk3301446",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -114833,7 +114833,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3025,
@@ -120886,7 +120886,7 @@
   "model_name_norm": "p20cbeaardgastw20b50b",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -120913,7 +120913,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:30",
-  "updated_at": "2026-12-05 19:43:30"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3185,
@@ -134908,7 +134908,7 @@
   "model_name_norm": "20187764ciaox25clpg",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -134935,7 +134935,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3554,
@@ -137758,7 +137758,7 @@
   "model_name_norm": "termgascondensii20wkd6140000000xx1c",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -137785,7 +137785,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3629,
@@ -138594,7 +138594,7 @@
   "model_name_norm": "ecogaskompakt",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -138621,7 +138621,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3651,
@@ -147410,7 +147410,7 @@
   "model_name_norm": "p20cnlpropaantw20b51h",
   "category": "combi",
   "condensing": null,
-  "fuel": null,
+  "fuel": "lpg",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -147437,7 +147437,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 3883,
@@ -157366,7 +157366,7 @@
   "model_name_norm": "7721662gasbrennwertstandkesselgas120ace45performance43kw",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -157393,7 +157393,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4145,
@@ -157404,7 +157404,7 @@
   "model_name_norm": "7721669gasbrennwertstandkesselgas120ace65basic65kw",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -157431,7 +157431,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4146,
@@ -157480,7 +157480,7 @@
   "model_name_norm": "100017752caloratowergas25s",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -157507,7 +157507,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4148,
@@ -158582,7 +158582,7 @@
   "model_name_norm": "7697628bgb50iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -158609,7 +158609,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4177,
@@ -159684,7 +159684,7 @@
   "model_name_norm": "7628296wgb15hegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -159711,7 +159711,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4206,
@@ -159722,7 +159722,7 @@
   "model_name_norm": "7697603wgbu15illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -159749,7 +159749,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4207,
@@ -159760,7 +159760,7 @@
   "model_name_norm": "7697605wgbu20illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -159787,7 +159787,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4208,
@@ -159798,7 +159798,7 @@
   "model_name_norm": "7697609wgb50illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -159825,7 +159825,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4209,
@@ -161964,7 +161964,7 @@
   "model_name_norm": "defrodcgsmart321fg202e",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -161991,7 +161991,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4266,
@@ -162040,7 +162040,7 @@
   "model_name_norm": "ecogaspro30",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -162067,7 +162067,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4268,
@@ -162116,7 +162116,7 @@
   "model_name_norm": "ecogas18",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -162143,7 +162143,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4270,
@@ -162230,7 +162230,7 @@
   "model_name_norm": "ecoheatplusgasbasisf",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -162257,7 +162257,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4273,
@@ -162344,7 +162344,7 @@
   "model_name_norm": "ecoheatplusgaspremiumhen",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -162371,7 +162371,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4276,
@@ -162458,7 +162458,7 @@
   "model_name_norm": "ratiolineplusgas20f",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -162485,7 +162485,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4279,
@@ -166068,7 +166068,7 @@
   "model_name_norm": "50topgasmax50",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -166095,7 +166095,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4374,
@@ -166106,7 +166106,7 @@
   "model_name_norm": "50topgasmax65",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -166133,7 +166133,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4375,
@@ -176024,7 +176024,7 @@
   "model_name_norm": "termgascondens25pwmwkj4360000000plc",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -176051,7 +176051,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4636,
@@ -180584,7 +180584,7 @@
   "model_name_norm": "41topgasclassic18",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -180611,7 +180611,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4756,
@@ -180622,7 +180622,7 @@
   "model_name_norm": "41topgasclassic24",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -180649,7 +180649,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4757,
@@ -180660,7 +180660,7 @@
   "model_name_norm": "41topgasclassic30",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -180687,7 +180687,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4758,
@@ -180736,7 +180736,7 @@
   "model_name_norm": "45ultragas35",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -180763,7 +180763,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4760,
@@ -184270,7 +184270,7 @@
   "model_name_norm": "45ultragas20",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -184297,7 +184297,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4853,
@@ -185030,7 +185030,7 @@
   "model_name_norm": "7697627bgb50illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -185057,7 +185057,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4873,
@@ -186968,7 +186968,7 @@
   "model_name_norm": "7628238whs10llgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -186995,7 +186995,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4924,
@@ -187006,7 +187006,7 @@
   "model_name_norm": "7628239whs10egas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187033,7 +187033,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4925,
@@ -187044,7 +187044,7 @@
   "model_name_norm": "7628298wgb20hegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187071,7 +187071,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4926,
@@ -187082,7 +187082,7 @@
   "model_name_norm": "7628299wgb28hllgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187109,7 +187109,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4927,
@@ -187120,7 +187120,7 @@
   "model_name_norm": "7628300wgb28hegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187147,7 +187147,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4928,
@@ -187158,7 +187158,7 @@
   "model_name_norm": "7651102wgbu20hllgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187185,7 +187185,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4929,
@@ -187500,7 +187500,7 @@
   "model_name_norm": "7697604wgbu15iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -187527,7 +187527,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 4938,
@@ -190350,7 +190350,7 @@
   "model_name_norm": "ecogaspro18",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -190377,7 +190377,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5013,
@@ -190502,7 +190502,7 @@
   "model_name_norm": "ecogas24",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -190529,7 +190529,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5017,
@@ -207602,7 +207602,7 @@
   "model_name_norm": "45ultragas70",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -207629,7 +207629,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5467,
@@ -211022,7 +211022,7 @@
   "model_name_norm": "100010820gas110eco65",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -211049,7 +211049,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5557,
@@ -211060,7 +211060,7 @@
   "model_name_norm": "100017753caloratowergas35s",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -211087,7 +211087,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5558,
@@ -211136,7 +211136,7 @@
   "model_name_norm": "7721663gasbrennwertstandkesselgas120ace65performance65kw",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -211163,7 +211163,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5560,
@@ -212960,7 +212960,7 @@
   "model_name_norm": "7628295wgb15hllgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -212987,7 +212987,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5608,
@@ -213074,7 +213074,7 @@
   "model_name_norm": "defrodcgsmart241fg202e",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -213101,7 +213101,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5611,
@@ -214594,7 +214594,7 @@
   "model_name_norm": "7697611wgb70illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -214621,7 +214621,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:31",
-  "updated_at": "2026-12-05 19:43:31"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5651,
@@ -217026,7 +217026,7 @@
   "model_name_norm": "termgascondensii35wkj6130000000xx1c",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -217053,7 +217053,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5715,
@@ -217254,7 +217254,7 @@
   "model_name_norm": "ecoduogasf1526",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -217281,7 +217281,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 5721,
@@ -233708,7 +233708,7 @@
   "model_name_norm": "45ultragas50",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -233735,7 +233735,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6154,
@@ -236748,7 +236748,7 @@
   "model_name_norm": "modugas24ds",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -236775,7 +236775,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6234,
@@ -237432,7 +237432,7 @@
   "model_name_norm": "45ultragas15",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -237459,7 +237459,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6252,
@@ -237508,7 +237508,7 @@
   "model_name_norm": "7721668gasbrennwertstandkesselgas120ace45basic43kw",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -237535,7 +237535,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6254,
@@ -237622,7 +237622,7 @@
   "model_name_norm": "100017751caloratowergas15s",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -237649,7 +237649,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6257,
@@ -239712,7 +239712,7 @@
   "model_name_norm": "7628297wgb20hllgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -239739,7 +239739,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6312,
@@ -241726,7 +241726,7 @@
   "model_name_norm": "defrodcgcomfort25plus1fg202e",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -241753,7 +241753,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6365,
@@ -241840,7 +241840,7 @@
   "model_name_norm": "ecoduogasn1526i",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -241867,7 +241867,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6368,
@@ -241954,7 +241954,7 @@
   "model_name_norm": "ecogas45",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -241981,7 +241981,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6371,
@@ -242182,7 +242182,7 @@
   "model_name_norm": "ecoheatplusgasmediumhef",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -242209,7 +242209,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6377,
@@ -242220,7 +242220,7 @@
   "model_name_norm": "ecoheatplusgaspremiumhef",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -242247,7 +242247,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6378,
@@ -242334,7 +242334,7 @@
   "model_name_norm": "ratiolineplusgas20n",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -242361,7 +242361,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6381,
@@ -242410,7 +242410,7 @@
   "model_name_norm": "termgascondensii20wkj6150000000xx1c",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -242437,7 +242437,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6383,
@@ -242714,7 +242714,7 @@
   "model_name_norm": "defrodcgsmart201fg202e",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -242741,7 +242741,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6391,
@@ -242980,7 +242980,7 @@
   "model_name_norm": "7697612wgb70iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -243007,7 +243007,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6398,
@@ -259776,7 +259776,7 @@
   "model_name_norm": "termgascondens20pwmwkj4400000000plc",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -259803,7 +259803,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6840,
@@ -261106,7 +261106,7 @@
   "model_name_norm": "41topgasclassic12",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -261133,7 +261133,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6875,
@@ -264070,7 +264070,7 @@
   "model_name_norm": "45ultragas27",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -264097,7 +264097,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6953,
@@ -265134,7 +265134,7 @@
   "model_name_norm": "7697630bgb70illgas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -265161,7 +265161,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6981,
@@ -265172,7 +265172,7 @@
   "model_name_norm": "7697631bgb70iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -265199,7 +265199,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 6982,
@@ -265856,7 +265856,7 @@
   "model_name_norm": "7652936bgb50hegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -265883,7 +265883,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7000,
@@ -267870,7 +267870,7 @@
   "model_name_norm": "7697606wgbu20iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -267897,7 +267897,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7053,
@@ -267908,7 +267908,7 @@
   "model_name_norm": "7697610wgb50iegas",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -267935,7 +267935,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:32",
-  "updated_at": "2026-12-05 19:43:32"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7054,
@@ -268402,7 +268402,7 @@
   "model_name_norm": "defrodcgcomfort251fg202e",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "natural_gas",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -268429,7 +268429,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7067,
@@ -270112,7 +270112,7 @@
   "model_name_norm": "termgascondensii25wkj6110000000xx1c",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270139,7 +270139,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7112,
@@ -270720,7 +270720,7 @@
   "model_name_norm": "ecogaspro24",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270747,7 +270747,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7128,
@@ -270758,7 +270758,7 @@
   "model_name_norm": "ecoduogasn1526",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270785,7 +270785,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7129,
@@ -270796,7 +270796,7 @@
   "model_name_norm": "ecoduogasf1526i",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270823,7 +270823,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7130,
@@ -270872,7 +270872,7 @@
   "model_name_norm": "ecogas11",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270899,7 +270899,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7132,
@@ -270910,7 +270910,7 @@
   "model_name_norm": "ecogas30",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -270937,7 +270937,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner MHG Heiztechnik GmbH",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7133,
@@ -270986,7 +270986,7 @@
   "model_name_norm": "ecoheatplusgasbasisn",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -271013,7 +271013,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7135,
@@ -271024,7 +271024,7 @@
   "model_name_norm": "ecoheatplusgasmediumhen",
   "category": "space_heating_only",
   "condensing": null,
-  "fuel": null,
+  "fuel": "gas_unspecified",
   "gas_category": null,
   "appliance_types": null,
   "burner_type": null,
@@ -271051,7 +271051,7 @@
   "confidence": "high",
   "notes": "EPREL type BOILER; trademark owner Intercal Wärmetechnik GmbH & Co. KG",
   "created_at": "2026-12-05 19:43:33",
-  "updated_at": "2026-12-05 19:43:33"
+  "updated_at": "2026-12-05 19:51:14"
  },
  {
   "id": 7136,

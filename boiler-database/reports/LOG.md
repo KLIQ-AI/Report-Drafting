@@ -26,3 +26,8 @@
 - Key saved by Vincent as a network secret for eprel.ec.europa.eu (proxy-injected; never in repo). Probe OK: 59,920 spaceheaters records.
 - eprel_load.py --download-only: 600 pages cached (~35 min, 2-5 s/request). eprel_boilers.py: BOILER only, BE-available only → 7,203 new + 40 merged. brands.py canonicalised 1,126 brand strings.
 - Fuel not derivable from EPREL; options presented to Vincent. Checkpoint 3 written.
+
+## 2026-12-05: fuel = gas only (Vincent: "only gas for the moment", option "Mark gas only")
+- New scripts/mark_gas.py fills empty `fuel` only where the model name states gas: LPG/propane/propaan/Flüssiggas → `lpg`; aardgas/Erdgas/E-Gas/LL-Gas/G20 → `natural_gas`; a word that is or ends in gas (Gas 120, ecoGAS, TopGas, TERMGAS) → `gas_unspecified`. Whole-word tests ('PEGASUS' excluded). Provenance points to the model name's own source with note "fuel stated in model name".
+- +115 models (37 natural_gas, 14 lpg, 64 gas_unspecified). Totals: 237 gas-marked, 24 heating_oil (kept: stated on BE manufacturer pages; no new oil/electric added), 7,150 unknown.
+- Most EPREL boilers stay without fuel: EPREL does not publish it. Next gas evidence: typeplate gas category (I2E+, II2E+3P) from field photos and manuals.
