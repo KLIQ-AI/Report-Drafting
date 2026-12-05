@@ -1,0 +1,12 @@
+# Copyrighted manufacturer material: internal cache only, never commit or redistribute
+images/*
+!images/.gitkeep
+raw/*
+!raw/.gitkeep
+# Customer exports stay local
+input/*
+!input/.gitkeep
+scripts/.venv/
+__pycache__/
+*.pyc
+.DS_Store
