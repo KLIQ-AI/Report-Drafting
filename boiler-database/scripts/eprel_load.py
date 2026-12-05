@@ -154,6 +154,7 @@ def main() -> None:
     ap.add_argument("--probe", action="store_true")
     ap.add_argument("--max-pages", type=int)
     ap.add_argument("--from-cache", action="store_true")
+    ap.add_argument("--download-only", action="store_true", help="fetch and cache all pages, load nothing")
     a = ap.parse_args()
     s = requests.Session()
     s.headers.update({"User-Agent": UA})
@@ -177,6 +178,18 @@ def main() -> None:
         print(f"{t} records, {pages} pages, ~{est_h:.1f} h at 2-5 s/request")
         if est_h > 2:
             sys.exit("Over 2 hours: ask Vincent first (rule 8). Re-run with --max-pages N to stay under.")
+    if a.download_only:
+        p = 2
+        while not pages or p <= pages:
+            doc = get_page(s, p)
+            n = len(records(doc["body"]))
+            if p % 25 == 0 or n == 0:
+                print(f"page {p}: {n} records", flush=True)
+            if n == 0:
+                break
+            p += 1
+        print("download complete", flush=True)
+        return
     db = sqlite3.connect(ROOT / "data" / "boilers.sqlite")
     loaded, p = 0, 1
     while True:
