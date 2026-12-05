@@ -262,7 +262,7 @@
   "terms_status": "key_required",
   "robots_checked_at": null,
   "terms_checked_at": null,
-  "last_run": null,
+  "last_run": "2026-12-05",
   "notes": "Key requested via form; terms PDF at ec.europa.eu/assets/move-ener/eprel/EPREL Public/Public API Term and Conditions/API_TERMS_AND_CONDITIONS_EN.pdf. Product group code 'spaceheaters' (covers boilers and combination heaters). STOP until key arrives."
  },
  {

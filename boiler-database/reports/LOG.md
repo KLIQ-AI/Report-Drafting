@@ -21,3 +21,8 @@
 - Vincent shared the EPREL key in chat; it was not written to any file. Request to store it as a network secret for this cloud session was declined → EPREL is not called from the cloud session.
 - Wrote scripts/eprel_load.py (list endpoint only, X-API-KEY header, cached pages, --probe / --max-pages / --from-cache, stops on 401/403 and on runs > 2 h). Endpoint paths and field names unverified until --probe runs.
 - Recommended: rotate the key, since it appeared in a chat transcript.
+
+## 2026-12-05: Phase 1 EPREL
+- Key saved by Vincent as a network secret for eprel.ec.europa.eu (proxy-injected; never in repo). Probe OK: 59,920 spaceheaters records.
+- eprel_load.py --download-only: 600 pages cached (~35 min, 2-5 s/request). eprel_boilers.py: BOILER only, BE-available only → 7,203 new + 40 merged. brands.py canonicalised 1,126 brand strings.
+- Fuel not derivable from EPREL; options presented to Vincent. Checkpoint 3 written.

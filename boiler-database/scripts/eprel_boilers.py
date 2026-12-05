@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = "eprel_api"
-BOILER_TYPES = {"BOILER", "FUEL_BOILER", "GAS_BOILER", "OIL_BOILER", "BOILER_SPACE_HEATER", "BOILER_COMBINATION_HEATER", "COGENERATION"}  # adjusted after --types
+BOILER_TYPES = {"BOILER"}  # EPREL types seen: HEAT_PUMP, LOW_TEMPERATURE_HEAT_PUMP, BOILER, COGENERATION (39 micro-CHP, excluded)
 TODAY = date.today()
 
 
