@@ -1,0 +1,15 @@
+id,brand,model,model_norm,fuel,forced_draught,output_kw_min,output_kw_max,market_from,market_to,notes
+1,Weishaupt,WG5/1,wg51,gas,yes,12.0,50.0,,,"series WG5-40 (LowNOx); page: ""Gasgebläsebrenner der Baureihe W"""
+2,Weishaupt,WG10/0,wg100,gas,yes,12.0,50.0,,,series WG5-40 (LowNOx); LowNOx table
+3,Weishaupt,WG10/1,wg101,gas,yes,25.0,110.0,,,series WG5-40 (LowNOx); LowNOx table
+4,Weishaupt,WG20/1,wg201,gas,yes,35.0,200.0,,,series WG5-40 (LowNOx); LowNOx table
+5,Weishaupt,WG30/1,wg301,gas,yes,40.0,350.0,,,series WG5-40 (LowNOx); LowNOx table
+6,Weishaupt,WG40/1,wg401,gas,yes,55.0,550.0,,,series WG5-40 (LowNOx); LowNOx table
+7,Weishaupt,WG40/2,wg402,gas,yes,60.0,600.0,,,series WG5-40 (PLN premix); PLN table
+8,Weishaupt,WG40/3,wg403,gas,yes,60.0,700.0,,,series WG5-40 (PLN premix); PLN table
+9,Weishaupt,WG10/0 ZMI,wg100zmi,gas,yes,1.0,60.0,,,series WG5-40 (ZMI); ZMI extended-range table; page lists type as WG10/0 under ZMI heading
+10,Weishaupt,WG10/1 ZMI,wg101zmi,gas,yes,8.0,135.0,,,series WG5-40 (ZMI); ZMI table; page lists type as WG10/1 under ZMI heading
+11,Weishaupt,WG20/1 ZMI,wg201zmi,gas,yes,14.0,235.0,,,series WG5-40 (ZMI); ZMI table; page lists type as WG20/1 under ZMI heading
+12,Weishaupt,purflam (series),purflamseries,oil,unknown,16.5,40.0,,,"series purflam; SERIES-LEVEL, overview page Leistungsklassen"
+13,Weishaupt,WL5-40 (series),wl540series,oil,unknown,16.5,570.0,,,"series WL5-40; SERIES-LEVEL, overview page"
+14,Weishaupt,WGL30-40 (series),wgl3040series,dual,unknown,70.0,550.0,,,"series WGL30-40; SERIES-LEVEL, page: ""für Gas und Öl"""

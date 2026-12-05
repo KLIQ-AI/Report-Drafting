@@ -13,10 +13,11 @@ Exports (CSV/JSON per table) will be written to `data/export/` from Phase 1 on.
 | column | meaning |
 |---|---|
 | brand, brand_group | brand on the plate; group (Vaillant Group, BDR Thermea, Bosch, Ariston Group, Viessmann, ...) |
+| series | commercial family as the source groups it (e.g. `Cerapur 4`) |
 | model_name / model_name_norm | model as printed on the plate / normalised form |
 | category | `combi` \| `system` \| `heat_only` \| `unknown` |
 | condensing | `yes` \| `no` \| `unknown` |
-| fuel | `natural_gas` \| `lpg` \| `heating_oil` \| `multi` \| `unknown` |
+| fuel | `natural_gas` \| `lpg` \| `gas_unspecified` (source says gas, not which) \| `heating_oil` \| `multi` \| `unknown` |
 | gas_category | as printed, e.g. `I2E+`, `II2E+3P` (BE: 2E+ = G20 20 mbar / G25 25 mbar; 3P = propane 37 mbar) |
 | appliance_types | JSON array per NBN CR 1749 / CEN/TR 1749: `B11`, `B11BS`, `B23`, `B23P`, `C13`, `C33`, `C43`, `C53`, `C63`, `C83`, `C93`... all that apply |
 | burner_type | `atmospheric_non_premix_GI` \| `premix_GI` \| `fan_burner_GII` \| `unknown` |

@@ -1,0 +1,723 @@
+[
+ {
+  "id": 1,
+  "model_id": 4,
+  "code": "7739400908",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 2,
+  "model_id": 5,
+  "code": "7739400909",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 3,
+  "model_id": 6,
+  "code": "7739400910",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 4,
+  "model_id": 6,
+  "code": "7736900206",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 5,
+  "model_id": 5,
+  "code": "7736900207",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 6,
+  "model_id": 4,
+  "code": "7736900208",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 7,
+  "model_id": 122,
+  "code": "3116701257",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 8,
+  "model_id": 14,
+  "code": "7716701409",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 9,
+  "model_id": 14,
+  "code": "7739400627",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 10,
+  "model_id": 15,
+  "code": "7716701257",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 11,
+  "model_id": 16,
+  "code": "3112231398",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 12,
+  "model_id": 65,
+  "code": "7738100326",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 13,
+  "model_id": 16,
+  "code": "7712231398",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 14,
+  "model_id": 123,
+  "code": "3113231590",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 15,
+  "model_id": 12,
+  "code": "7713231590",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 16,
+  "model_id": 11,
+  "code": "7713231592",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 17,
+  "model_id": 26,
+  "code": "7739401273",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 18,
+  "model_id": 26,
+  "code": "7736900321",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 19,
+  "model_id": 27,
+  "code": "7739401274",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 20,
+  "model_id": 28,
+  "code": "7739401275",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 21,
+  "model_id": 124,
+  "code": "3112331885",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 22,
+  "model_id": 125,
+  "code": "3113231592",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 23,
+  "model_id": 27,
+  "code": "7736900739",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 24,
+  "model_id": 28,
+  "code": "7736900740",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 25,
+  "model_id": 32,
+  "code": "7739453238",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 26,
+  "model_id": 31,
+  "code": "7739453239",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 27,
+  "model_id": 29,
+  "code": "7739453240",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 28,
+  "model_id": 30,
+  "code": "7739453241",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 29,
+  "model_id": 32,
+  "code": "7736900791",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 30,
+  "model_id": 31,
+  "code": "7736900792",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 31,
+  "model_id": 29,
+  "code": "7736900793",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 32,
+  "model_id": 30,
+  "code": "7736900794",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 33,
+  "model_id": 126,
+  "code": "3114311062",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 34,
+  "model_id": 127,
+  "code": "3114311173",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 35,
+  "model_id": 37,
+  "code": "7739401292",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 36,
+  "model_id": 38,
+  "code": "7739401293",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 37,
+  "model_id": 68,
+  "code": "7738100624",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 38,
+  "model_id": 69,
+  "code": "7738100625",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 39,
+  "model_id": 70,
+  "code": "7738100697",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 40,
+  "model_id": 71,
+  "code": "7738100698",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 41,
+  "model_id": 74,
+  "code": "7738100699",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 42,
+  "model_id": 72,
+  "code": "7738100700",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 43,
+  "model_id": 76,
+  "code": "7738100701",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 44,
+  "model_id": 73,
+  "code": "7738100702",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 45,
+  "model_id": 77,
+  "code": "7738100703",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 46,
+  "model_id": 78,
+  "code": "7738100704",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 47,
+  "model_id": 39,
+  "code": "7739401290",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 48,
+  "model_id": 128,
+  "code": "7736700883",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 49,
+  "model_id": 48,
+  "code": "7736901083",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 50,
+  "model_id": 42,
+  "code": "7736901084",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 51,
+  "model_id": 41,
+  "code": "7736901105",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 52,
+  "model_id": 43,
+  "code": "7736901106",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 53,
+  "model_id": 45,
+  "code": "7736901107",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 54,
+  "model_id": 44,
+  "code": "7736901108",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 55,
+  "model_id": 47,
+  "code": "7736901109",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 56,
+  "model_id": 46,
+  "code": "7736901110",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 57,
+  "model_id": 49,
+  "code": "7736901113",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 58,
+  "model_id": 51,
+  "code": "7736901114",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 59,
+  "model_id": 50,
+  "code": "7736901115",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 60,
+  "model_id": 41,
+  "code": "7736901440",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 61,
+  "model_id": 42,
+  "code": "7736901441",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 62,
+  "model_id": 129,
+  "code": "7736901442",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 63,
+  "model_id": 44,
+  "code": "7736901443",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 64,
+  "model_id": 130,
+  "code": "7736901444",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 65,
+  "model_id": 46,
+  "code": "7736901452",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 66,
+  "model_id": 52,
+  "code": "7739401271",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 67,
+  "model_id": 53,
+  "code": "7739401272",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 68,
+  "model_id": 53,
+  "code": "7716701446",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 69,
+  "model_id": 52,
+  "code": "7716701447",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 70,
+  "model_id": 56,
+  "code": "7736901840",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 71,
+  "model_id": 57,
+  "code": "7736901841",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 72,
+  "model_id": 56,
+  "code": "7736901842",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 73,
+  "model_id": 57,
+  "code": "7736901843",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 74,
+  "model_id": 58,
+  "code": "7738100917",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 75,
+  "model_id": 58,
+  "code": "7738100931",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 76,
+  "model_id": 82,
+  "code": "7738101003",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 77,
+  "model_id": 83,
+  "code": "7738101004",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 78,
+  "model_id": 81,
+  "code": "7738101005",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 79,
+  "model_id": 173,
+  "code": "7736902515",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 80,
+  "model_id": 174,
+  "code": "7736902516",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 81,
+  "model_id": 62,
+  "code": "7736701647",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 82,
+  "model_id": 92,
+  "code": "7739401278",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 83,
+  "model_id": 93,
+  "code": "7739401279",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 84,
+  "model_id": 177,
+  "code": "7739401280",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 85,
+  "model_id": 95,
+  "code": "7739401281",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 86,
+  "model_id": 96,
+  "code": "7739401282",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 87,
+  "model_id": 92,
+  "code": "7731600001",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 88,
+  "model_id": 93,
+  "code": "7731600002",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 89,
+  "model_id": 177,
+  "code": "7731600003",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 90,
+  "model_id": 95,
+  "code": "7731600004",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 91,
+  "model_id": 96,
+  "code": "7731600005",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 92,
+  "model_id": 105,
+  "code": "7736600773",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 93,
+  "model_id": 106,
+  "code": "7736600774",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 94,
+  "model_id": 103,
+  "code": "8718576446",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 95,
+  "model_id": 107,
+  "code": "7736602437",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 96,
+  "model_id": 108,
+  "code": "7736602438",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 97,
+  "model_id": 109,
+  "code": "7736602451",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 98,
+  "model_id": 110,
+  "code": "7736602452",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 99,
+  "model_id": 111,
+  "code": "7736602453",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 100,
+  "model_id": 112,
+  "code": "7736602454",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 101,
+  "model_id": 113,
+  "code": "7736602455",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 102,
+  "model_id": 114,
+  "code": "7731600221",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 103,
+  "model_id": 115,
+  "code": "7731600222",
+  "code_kind": "article (energy-label doc nr)",
+  "source_id": "bosch_be_docfinder"
+ }
+]

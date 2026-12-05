@@ -1,0 +1,857 @@
+[
+ {
+  "id": 1,
+  "model_id": 4,
+  "alias": "CerapurSmart TOP 14-3 CE ZSB",
+  "alias_norm": "cerapursmarttop143cezsb",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 2,
+  "model_id": 5,
+  "alias": "CerapurSmart TOP 22-3 CE ZSB",
+  "alias_norm": "cerapursmarttop223cezsb",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 3,
+  "model_id": 6,
+  "alias": "CerapurSmart TOP 22/28-3 CE ZWB",
+  "alias_norm": "cerapursmarttop22283cezwb",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 4,
+  "model_id": 122,
+  "alias": "CerapurAcu ZBS 22/175-3 31",
+  "alias_norm": "cerapuracuzbs22175331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 5,
+  "model_id": 14,
+  "alias": "CerapurAcu-Smart ZWSB30-4 A 23",
+  "alias_norm": "cerapuracusmartzwsb304a23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 6,
+  "model_id": 14,
+  "alias": "CerapurAcu ZWSB30-4 31",
+  "alias_norm": "cerapuracuzwsb30431",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 7,
+  "model_id": 15,
+  "alias": "CerapurAcu TOP 22/175-3 ZBS",
+  "alias_norm": "cerapuracutop221753zbs",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 8,
+  "model_id": 16,
+  "alias": "CerapurSolar CSW30-3",
+  "alias_norm": "cerapursolarcsw303",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 9,
+  "model_id": 65,
+  "alias": "CerapurSolar-Comfort CSW 24/75-3 A 23",
+  "alias_norm": "cerapursolarcomfortcsw24753a23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 10,
+  "model_id": 16,
+  "alias": "CerapurSolar CSW 30-3 A 23",
+  "alias_norm": "cerapursolarcsw303a23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 11,
+  "model_id": 123,
+  "alias": "CerapurComfort ZWBR 42-3 31",
+  "alias_norm": "cerapurcomfortzwbr42331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 12,
+  "model_id": 12,
+  "alias": "CerapurComfort TOP42-3 ZWBR",
+  "alias_norm": "cerapurcomforttop423zwbr",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 13,
+  "model_id": 11,
+  "alias": "CerapurComfort TOP30-3ZWBR",
+  "alias_norm": "cerapurcomforttop303zwbr",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 14,
+  "model_id": 26,
+  "alias": "Cerastar ZWR 24-7 KE 31",
+  "alias_norm": "cerastarzwr247ke31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 15,
+  "model_id": 26,
+  "alias": "Cerastar ZWR 24-7 KE 23",
+  "alias_norm": "cerastarzwr247ke23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 16,
+  "model_id": 27,
+  "alias": "CeraclassExcellence ZWC 24-3 MFK E 31 S3692",
+  "alias_norm": "ceraclassexcellencezwc243mfke31s3692",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 17,
+  "model_id": 28,
+  "alias": "CeraclassExcellence ZWC 28-3 MFK E 31 S3692",
+  "alias_norm": "ceraclassexcellencezwc283mfke31s3692",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 18,
+  "model_id": 124,
+  "alias": "CeraclassExcellence ZB 42-3 31",
+  "alias_norm": "ceraclassexcellencezb42331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 19,
+  "model_id": 125,
+  "alias": "CeraclassExcellence ZWBR 30-3 31",
+  "alias_norm": "ceraclassexcellencezwbr30331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 20,
+  "model_id": 27,
+  "alias": "CeraclassExcellence ZWC 24-3 MFK E 23 S3692",
+  "alias_norm": "ceraclassexcellencezwc243mfke23s3692",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 21,
+  "model_id": 28,
+  "alias": "CeraclassExcellence ZWC 28-3 MFK E 23 S3692",
+  "alias_norm": "ceraclassexcellencezwc283mfke23s3692",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 22,
+  "model_id": 32,
+  "alias": "CerapurCompact ZWB 30-1 DE 31",
+  "alias_norm": "cerapurcompactzwb301de31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 23,
+  "model_id": 31,
+  "alias": "CerapurCompact ZWB 28-1 DE 31",
+  "alias_norm": "cerapurcompactzwb281de31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 24,
+  "model_id": 29,
+  "alias": "CerapurCompact ZSB 14-1 DE 31",
+  "alias_norm": "cerapurcompactzsb141de31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 25,
+  "model_id": 30,
+  "alias": "CerapurCompact ZSB 24-1 DE 31",
+  "alias_norm": "cerapurcompactzsb241de31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 26,
+  "model_id": 32,
+  "alias": "CerapurCompact ZWB 30-1 DE 23 S3600",
+  "alias_norm": "cerapurcompactzwb301de23s3600",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 27,
+  "model_id": 31,
+  "alias": "CerapurCompact ZWB 28-1 DE 23 S3600",
+  "alias_norm": "cerapurcompactzwb281de23s3600",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 28,
+  "model_id": 29,
+  "alias": "CerapurCompact ZSB 14-1 DE 23 S3600",
+  "alias_norm": "cerapurcompactzsb141de23s3600",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 29,
+  "model_id": 30,
+  "alias": "CerapurCompact ZSB 24-1 DE 23 S3600",
+  "alias_norm": "cerapurcompactzsb241de23s3600",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 30,
+  "model_id": 126,
+  "alias": "CerapurModul ZBS 32/375-3 31",
+  "alias_norm": "cerapurmodulzbs32375331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 31,
+  "model_id": 127,
+  "alias": "CerapurModul ZBS 22/275-3 31",
+  "alias_norm": "cerapurmodulzbs22275331",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 32,
+  "model_id": 37,
+  "alias": "CerapurModul-Solar ZBS 14/210-3 SOE 31",
+  "alias_norm": "cerapurmodulsolarzbs142103soe31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 33,
+  "model_id": 38,
+  "alias": "CerapurModul-Solar ZBS 30/210-3 SOE 31",
+  "alias_norm": "cerapurmodulsolarzbs302103soe31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 34,
+  "model_id": 68,
+  "alias": "CerapurModul-Solar TOP14/400-3 ZBS SOLAR",
+  "alias_norm": "cerapurmodulsolartop144003zbssolar",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 35,
+  "model_id": 69,
+  "alias": "CerapurModul-Solar TOP30/475-3 ZBS SOLAR",
+  "alias_norm": "cerapurmodulsolartop304753zbssolar",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 36,
+  "model_id": 70,
+  "alias": "CerapurModul 9000i GC9000iWM 20/100 S 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm20100s23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 37,
+  "model_id": 71,
+  "alias": "CerapurModul 9000i GC9000iWM 20/150 S 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm20150s23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 38,
+  "model_id": 74,
+  "alias": "CerapurModul 9000i GC9000iWM 20/210 S 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm20210s23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 39,
+  "model_id": 72,
+  "alias": "CerapurModul 9000i GC9000iWM 30/100 S 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm30100s23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 40,
+  "model_id": 76,
+  "alias": "CerapurModul 9000i GC9000iWM 30/100 SB 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm30100sb23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 41,
+  "model_id": 73,
+  "alias": "CerapurModul 9000i GC9000iWM 30/150 S 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm30150s23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 42,
+  "model_id": 77,
+  "alias": "CerapurModul 9000i GC9000iWM 30/150 SB 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm30150sb23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 43,
+  "model_id": 78,
+  "alias": "CerapurModul 9000i GC9000iWM 30/150 23",
+  "alias_norm": "cerapurmodul9000igc9000iwm3015023",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 44,
+  "model_id": 39,
+  "alias": "CerapurMaxx ZBR 70-3 A 31",
+  "alias_norm": "cerapurmaxxzbr703a31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 45,
+  "model_id": 128,
+  "alias": "CerapurMaxx ZBR 70-3 G20",
+  "alias_norm": "cerapurmaxxzbr703g20",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 46,
+  "model_id": 48,
+  "alias": "Condens 7000i W GC7000iW 28 C 23/21",
+  "alias_norm": "condens7000iwgc7000iw28c2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 47,
+  "model_id": 42,
+  "alias": "Condens 7000i W GC7000iW 24 23/21",
+  "alias_norm": "condens7000iwgc7000iw242321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 48,
+  "model_id": 41,
+  "alias": "Condens 7000i W GC7000iW 14 23/21",
+  "alias_norm": "condens7000iwgc7000iw142321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 49,
+  "model_id": 43,
+  "alias": "Condens 7000i W GC7000iW 24 B 23/21",
+  "alias_norm": "condens7000iwgc7000iw24b2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 50,
+  "model_id": 45,
+  "alias": "Condens 7000i W GC7000iW 35 B 23/21",
+  "alias_norm": "condens7000iwgc7000iw35b2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 51,
+  "model_id": 44,
+  "alias": "Condens 7000i W GC7000iW 35 23/21",
+  "alias_norm": "condens7000iwgc7000iw352321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 52,
+  "model_id": 47,
+  "alias": "Condens 7000i W GC7000iW 42 B 23/21",
+  "alias_norm": "condens7000iwgc7000iw42b2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 53,
+  "model_id": 46,
+  "alias": "Condens 7000i W GC7000iW 42 23/21",
+  "alias_norm": "condens7000iwgc7000iw422321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 54,
+  "model_id": 49,
+  "alias": "Condens 7000i W GC7000iW 28 BC 23/21",
+  "alias_norm": "condens7000iwgc7000iw28bc2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 55,
+  "model_id": 51,
+  "alias": "Condens 7000i W GC7000iW 35 BC 23/21",
+  "alias_norm": "condens7000iwgc7000iw35bc2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 56,
+  "model_id": 50,
+  "alias": "Condens 7000i W GC7000iW 35 C 23/21",
+  "alias_norm": "condens7000iwgc7000iw35c2321",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 57,
+  "model_id": 41,
+  "alias": "Condens 7000i W GC7000iW 14 31",
+  "alias_norm": "condens7000iwgc7000iw1431",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 58,
+  "model_id": 42,
+  "alias": "Condens 7000i W GC7000iW 24 31",
+  "alias_norm": "condens7000iwgc7000iw2431",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 59,
+  "model_id": 129,
+  "alias": "Condens 7000i W GC7000iW 20/28 C 31",
+  "alias_norm": "condens7000iwgc7000iw2028c31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 60,
+  "model_id": 44,
+  "alias": "Condens 7000i W GC7000iW 35 31",
+  "alias_norm": "condens7000iwgc7000iw3531",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 61,
+  "model_id": 130,
+  "alias": "Condens 7000i W GC7000iW 30/35 C 31",
+  "alias_norm": "condens7000iwgc7000iw3035c31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 62,
+  "model_id": 46,
+  "alias": "Condens 7000i W GC7000iW 42 P 31",
+  "alias_norm": "condens7000iwgc7000iw42p31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 63,
+  "model_id": 52,
+  "alias": "CerapurAero ZWBH 26-4.1 A 31",
+  "alias_norm": "cerapuraerozwbh2641a31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 64,
+  "model_id": 53,
+  "alias": "CerapurAero ZSBH 16-4.1 A 31",
+  "alias_norm": "cerapuraerozsbh1641a31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 65,
+  "model_id": 53,
+  "alias": "CerapurAero ZSBH 16-4.1 A 23",
+  "alias_norm": "cerapuraerozsbh1641a23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 66,
+  "model_id": 52,
+  "alias": "CerapurAero ZWBH 26-4.1 A 23",
+  "alias_norm": "cerapuraerozwbh2641a23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 67,
+  "model_id": 56,
+  "alias": "Condens 2300i W GC2300IW 19/30 C 23",
+  "alias_norm": "condens2300iwgc2300iw1930c23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 68,
+  "model_id": 57,
+  "alias": "Condens 2300i W GC2300iW 24/30 C 23",
+  "alias_norm": "condens2300iwgc2300iw2430c23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 69,
+  "model_id": 56,
+  "alias": "Condens 2300i W GC2300iW 19/30 C 31",
+  "alias_norm": "condens2300iwgc2300iw1930c31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 70,
+  "model_id": 57,
+  "alias": "Condens 2300i W GC2300IW 24/30 C 31",
+  "alias_norm": "condens2300iwgc2300iw2430c31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 71,
+  "model_id": 58,
+  "alias": "Condens 8700i W GC8700iW 35/50 C23",
+  "alias_norm": "condens8700iwgc8700iw3550c23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 72,
+  "model_id": 58,
+  "alias": "Condens 8700i W GC8700iW 35/50 C31",
+  "alias_norm": "condens8700iwgc8700iw3550c31",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 73,
+  "model_id": 82,
+  "alias": "Condens 5300i WM GC5300iWM 24/100 S V2",
+  "alias_norm": "condens5300iwmgc5300iwm24100sv2",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 74,
+  "model_id": 83,
+  "alias": "Condens 5300i WM GC5300iWM 24/210 SO V2",
+  "alias_norm": "condens5300iwmgc5300iwm24210sov2",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 75,
+  "model_id": 81,
+  "alias": "Condens 5300i WM GC5300iWM 24/120 V2",
+  "alias_norm": "condens5300iwmgc5300iwm24120v2",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 76,
+  "model_id": 173,
+  "alias": "Condens 5300i W GC5300iW 20/25 C 23",
+  "alias_norm": "condens5300iwgc5300iw2025c23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 77,
+  "model_id": 174,
+  "alias": "Condens 5300i W GC5300iW 25 P 23",
+  "alias_norm": "condens5300iwgc5300iw25p23",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 78,
+  "model_id": 62,
+  "alias": "Condens 7000 WP GC7000WP 70 23",
+  "alias_norm": "condens7000wpgc7000wp7023",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 79,
+  "model_id": 92,
+  "alias": "SUPRAPUR KBR 16",
+  "alias_norm": "suprapurkbr16",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 80,
+  "model_id": 93,
+  "alias": "Suprapur KBR 30",
+  "alias_norm": "suprapurkbr30",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 81,
+  "model_id": 177,
+  "alias": "SUPRAPUR KBR 42",
+  "alias_norm": "suprapurkbr42",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 82,
+  "model_id": 95,
+  "alias": "Suprapur KSBR 16",
+  "alias_norm": "suprapurksbr16",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 83,
+  "model_id": 96,
+  "alias": "SUPRAPUR KSBR 30",
+  "alias_norm": "suprapurksbr30",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 84,
+  "model_id": 105,
+  "alias": "Suprapur-O KUB 19-4 KUB-19, MX25, CW400",
+  "alias_norm": "suprapurokub194kub19mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 85,
+  "model_id": 106,
+  "alias": "Suprapur-O KUB 27-4 KUB-27, MX25, CW400",
+  "alias_norm": "suprapurokub274kub27mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 86,
+  "model_id": 103,
+  "alias": "Suprapur-O KUB 19-3",
+  "alias_norm": "suprapurokub193",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 87,
+  "model_id": 107,
+  "alias": "Olio Condens 8000 F OC8000F 19 OC8000F-19, MX25, CW400",
+  "alias_norm": "oliocondens8000foc8000f19oc8000f19mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 88,
+  "model_id": 108,
+  "alias": "Olio Condens 8000 F OC8000F 27 OC8000F-27, MX25, CW400",
+  "alias_norm": "oliocondens8000foc8000f27oc8000f27mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 89,
+  "model_id": 109,
+  "alias": "Olio Condens 7000 F OC7000F 18 OC7000F-18, MX25, CW400",
+  "alias_norm": "oliocondens7000foc7000f18oc7000f18mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 90,
+  "model_id": 110,
+  "alias": "Olio Condens 7000 F OC7000F 22 OC7000F-22, MX25, CW400",
+  "alias_norm": "oliocondens7000foc7000f22oc7000f22mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 91,
+  "model_id": 111,
+  "alias": "Olio Condens 7000 F OC7000F 30 OC7000F-30, MX25, CW400",
+  "alias_norm": "oliocondens7000foc7000f30oc7000f30mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 92,
+  "model_id": 112,
+  "alias": "Olio Condens 7000 F OC7000F 35 OC7000F-35, MX25, CW400",
+  "alias_norm": "oliocondens7000foc7000f35oc7000f35mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 93,
+  "model_id": 113,
+  "alias": "Olio Condens 7000 F OC7000F 49 OC7000F-49, MX25, CW400",
+  "alias_norm": "oliocondens7000foc7000f49oc7000f49mx25cw400",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 94,
+  "model_id": 114,
+  "alias": "Olio Condens 2500 F OC2500FT 25 BE",
+  "alias_norm": "oliocondens2500foc2500ft25be",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ },
+ {
+  "id": 95,
+  "model_id": 115,
+  "alias": "Olio Condens 2500 F OC2500FT 32 BE",
+  "alias_norm": "oliocondens2500foc2500ft32be",
+  "kind": "label_title",
+  "alias_brand": null,
+  "source_id": "bosch_be_docfinder"
+ }
+]

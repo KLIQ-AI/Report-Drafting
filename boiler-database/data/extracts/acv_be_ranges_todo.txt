@@ -1,0 +1,5 @@
+# ACV BE documentation ranges (https://www.acv.com/belgie/documentation), boiler vs water heater NOT yet verified - read each range page before loading
+HeatMaster (T)C Evo; HeatMaster C; HeatMaster C, TC; HeatMaster TC; N Condens; N eco; Prestige; Mignon; Compact A; Compact HR; HR (BE); Kompakt (legacy, kompakt-2); Smart (ketel); ECO; GN; GS; HL; LCA; LCT; TER; Alfa; Glass; Inox G(E); S; Helio kit
+URL pattern: https://www.acv.com/belgie/documentation/range/<slug>
+# 2026-12-05 update: product kind NOT stated in titles -> not loaded, review: HeatMaster 25 C; HeatMaster 25/35/45/70/85/120 TC; HeatMaster (T)C Evo; N eco BMV3/4/5; Mignon MG/MGS/MG BC/X/XS/XB; Compact A 100/150/200; Compact HR (1985); GL/HR/HR BE/JUMBO; HR S1/S2/HRE; HRi; ECO/HL/HLE; GN 32-82; GS 15/25, GS E, GS HR; TER; S25/32/40; INOX G/GE; LCT; Alfa F/FV, Alfa Gas G/GP, Alfa Sprint
+# Excluded (not boilers per titles): LCA ("tanks"), Glass ("elektrische boilers")

@@ -1,0 +1,96 @@
+id,model_id,alias,alias_norm,kind,alias_brand,source_id
+1,4,CerapurSmart TOP 14-3 CE ZSB,cerapursmarttop143cezsb,label_title,,bosch_be_docfinder
+2,5,CerapurSmart TOP 22-3 CE ZSB,cerapursmarttop223cezsb,label_title,,bosch_be_docfinder
+3,6,CerapurSmart TOP 22/28-3 CE ZWB,cerapursmarttop22283cezwb,label_title,,bosch_be_docfinder
+4,122,CerapurAcu ZBS 22/175-3 31,cerapuracuzbs22175331,label_title,,bosch_be_docfinder
+5,14,CerapurAcu-Smart ZWSB30-4 A 23,cerapuracusmartzwsb304a23,label_title,,bosch_be_docfinder
+6,14,CerapurAcu ZWSB30-4 31,cerapuracuzwsb30431,label_title,,bosch_be_docfinder
+7,15,CerapurAcu TOP 22/175-3 ZBS,cerapuracutop221753zbs,label_title,,bosch_be_docfinder
+8,16,CerapurSolar CSW30-3,cerapursolarcsw303,label_title,,bosch_be_docfinder
+9,65,CerapurSolar-Comfort CSW 24/75-3 A 23,cerapursolarcomfortcsw24753a23,label_title,,bosch_be_docfinder
+10,16,CerapurSolar CSW 30-3 A 23,cerapursolarcsw303a23,label_title,,bosch_be_docfinder
+11,123,CerapurComfort ZWBR 42-3 31,cerapurcomfortzwbr42331,label_title,,bosch_be_docfinder
+12,12,CerapurComfort TOP42-3 ZWBR,cerapurcomforttop423zwbr,label_title,,bosch_be_docfinder
+13,11,CerapurComfort TOP30-3ZWBR,cerapurcomforttop303zwbr,label_title,,bosch_be_docfinder
+14,26,Cerastar ZWR 24-7 KE 31,cerastarzwr247ke31,label_title,,bosch_be_docfinder
+15,26,Cerastar ZWR 24-7 KE 23,cerastarzwr247ke23,label_title,,bosch_be_docfinder
+16,27,CeraclassExcellence ZWC 24-3 MFK E 31 S3692,ceraclassexcellencezwc243mfke31s3692,label_title,,bosch_be_docfinder
+17,28,CeraclassExcellence ZWC 28-3 MFK E 31 S3692,ceraclassexcellencezwc283mfke31s3692,label_title,,bosch_be_docfinder
+18,124,CeraclassExcellence ZB 42-3 31,ceraclassexcellencezb42331,label_title,,bosch_be_docfinder
+19,125,CeraclassExcellence ZWBR 30-3 31,ceraclassexcellencezwbr30331,label_title,,bosch_be_docfinder
+20,27,CeraclassExcellence ZWC 24-3 MFK E 23 S3692,ceraclassexcellencezwc243mfke23s3692,label_title,,bosch_be_docfinder
+21,28,CeraclassExcellence ZWC 28-3 MFK E 23 S3692,ceraclassexcellencezwc283mfke23s3692,label_title,,bosch_be_docfinder
+22,32,CerapurCompact ZWB 30-1 DE 31,cerapurcompactzwb301de31,label_title,,bosch_be_docfinder
+23,31,CerapurCompact ZWB 28-1 DE 31,cerapurcompactzwb281de31,label_title,,bosch_be_docfinder
+24,29,CerapurCompact ZSB 14-1 DE 31,cerapurcompactzsb141de31,label_title,,bosch_be_docfinder
+25,30,CerapurCompact ZSB 24-1 DE 31,cerapurcompactzsb241de31,label_title,,bosch_be_docfinder
+26,32,CerapurCompact ZWB 30-1 DE 23 S3600,cerapurcompactzwb301de23s3600,label_title,,bosch_be_docfinder
+27,31,CerapurCompact ZWB 28-1 DE 23 S3600,cerapurcompactzwb281de23s3600,label_title,,bosch_be_docfinder
+28,29,CerapurCompact ZSB 14-1 DE 23 S3600,cerapurcompactzsb141de23s3600,label_title,,bosch_be_docfinder
+29,30,CerapurCompact ZSB 24-1 DE 23 S3600,cerapurcompactzsb241de23s3600,label_title,,bosch_be_docfinder
+30,126,CerapurModul ZBS 32/375-3 31,cerapurmodulzbs32375331,label_title,,bosch_be_docfinder
+31,127,CerapurModul ZBS 22/275-3 31,cerapurmodulzbs22275331,label_title,,bosch_be_docfinder
+32,37,CerapurModul-Solar ZBS 14/210-3 SOE 31,cerapurmodulsolarzbs142103soe31,label_title,,bosch_be_docfinder
+33,38,CerapurModul-Solar ZBS 30/210-3 SOE 31,cerapurmodulsolarzbs302103soe31,label_title,,bosch_be_docfinder
+34,68,CerapurModul-Solar TOP14/400-3 ZBS SOLAR,cerapurmodulsolartop144003zbssolar,label_title,,bosch_be_docfinder
+35,69,CerapurModul-Solar TOP30/475-3 ZBS SOLAR,cerapurmodulsolartop304753zbssolar,label_title,,bosch_be_docfinder
+36,70,CerapurModul 9000i GC9000iWM 20/100 S 23,cerapurmodul9000igc9000iwm20100s23,label_title,,bosch_be_docfinder
+37,71,CerapurModul 9000i GC9000iWM 20/150 S 23,cerapurmodul9000igc9000iwm20150s23,label_title,,bosch_be_docfinder
+38,74,CerapurModul 9000i GC9000iWM 20/210 S 23,cerapurmodul9000igc9000iwm20210s23,label_title,,bosch_be_docfinder
+39,72,CerapurModul 9000i GC9000iWM 30/100 S 23,cerapurmodul9000igc9000iwm30100s23,label_title,,bosch_be_docfinder
+40,76,CerapurModul 9000i GC9000iWM 30/100 SB 23,cerapurmodul9000igc9000iwm30100sb23,label_title,,bosch_be_docfinder
+41,73,CerapurModul 9000i GC9000iWM 30/150 S 23,cerapurmodul9000igc9000iwm30150s23,label_title,,bosch_be_docfinder
+42,77,CerapurModul 9000i GC9000iWM 30/150 SB 23,cerapurmodul9000igc9000iwm30150sb23,label_title,,bosch_be_docfinder
+43,78,CerapurModul 9000i GC9000iWM 30/150 23,cerapurmodul9000igc9000iwm3015023,label_title,,bosch_be_docfinder
+44,39,CerapurMaxx ZBR 70-3 A 31,cerapurmaxxzbr703a31,label_title,,bosch_be_docfinder
+45,128,CerapurMaxx ZBR 70-3 G20,cerapurmaxxzbr703g20,label_title,,bosch_be_docfinder
+46,48,Condens 7000i W GC7000iW 28 C 23/21,condens7000iwgc7000iw28c2321,label_title,,bosch_be_docfinder
+47,42,Condens 7000i W GC7000iW 24 23/21,condens7000iwgc7000iw242321,label_title,,bosch_be_docfinder
+48,41,Condens 7000i W GC7000iW 14 23/21,condens7000iwgc7000iw142321,label_title,,bosch_be_docfinder
+49,43,Condens 7000i W GC7000iW 24 B 23/21,condens7000iwgc7000iw24b2321,label_title,,bosch_be_docfinder
+50,45,Condens 7000i W GC7000iW 35 B 23/21,condens7000iwgc7000iw35b2321,label_title,,bosch_be_docfinder
+51,44,Condens 7000i W GC7000iW 35 23/21,condens7000iwgc7000iw352321,label_title,,bosch_be_docfinder
+52,47,Condens 7000i W GC7000iW 42 B 23/21,condens7000iwgc7000iw42b2321,label_title,,bosch_be_docfinder
+53,46,Condens 7000i W GC7000iW 42 23/21,condens7000iwgc7000iw422321,label_title,,bosch_be_docfinder
+54,49,Condens 7000i W GC7000iW 28 BC 23/21,condens7000iwgc7000iw28bc2321,label_title,,bosch_be_docfinder
+55,51,Condens 7000i W GC7000iW 35 BC 23/21,condens7000iwgc7000iw35bc2321,label_title,,bosch_be_docfinder
+56,50,Condens 7000i W GC7000iW 35 C 23/21,condens7000iwgc7000iw35c2321,label_title,,bosch_be_docfinder
+57,41,Condens 7000i W GC7000iW 14 31,condens7000iwgc7000iw1431,label_title,,bosch_be_docfinder
+58,42,Condens 7000i W GC7000iW 24 31,condens7000iwgc7000iw2431,label_title,,bosch_be_docfinder
+59,129,Condens 7000i W GC7000iW 20/28 C 31,condens7000iwgc7000iw2028c31,label_title,,bosch_be_docfinder
+60,44,Condens 7000i W GC7000iW 35 31,condens7000iwgc7000iw3531,label_title,,bosch_be_docfinder
+61,130,Condens 7000i W GC7000iW 30/35 C 31,condens7000iwgc7000iw3035c31,label_title,,bosch_be_docfinder
+62,46,Condens 7000i W GC7000iW 42 P 31,condens7000iwgc7000iw42p31,label_title,,bosch_be_docfinder
+63,52,CerapurAero ZWBH 26-4.1 A 31,cerapuraerozwbh2641a31,label_title,,bosch_be_docfinder
+64,53,CerapurAero ZSBH 16-4.1 A 31,cerapuraerozsbh1641a31,label_title,,bosch_be_docfinder
+65,53,CerapurAero ZSBH 16-4.1 A 23,cerapuraerozsbh1641a23,label_title,,bosch_be_docfinder
+66,52,CerapurAero ZWBH 26-4.1 A 23,cerapuraerozwbh2641a23,label_title,,bosch_be_docfinder
+67,56,Condens 2300i W GC2300IW 19/30 C 23,condens2300iwgc2300iw1930c23,label_title,,bosch_be_docfinder
+68,57,Condens 2300i W GC2300iW 24/30 C 23,condens2300iwgc2300iw2430c23,label_title,,bosch_be_docfinder
+69,56,Condens 2300i W GC2300iW 19/30 C 31,condens2300iwgc2300iw1930c31,label_title,,bosch_be_docfinder
+70,57,Condens 2300i W GC2300IW 24/30 C 31,condens2300iwgc2300iw2430c31,label_title,,bosch_be_docfinder
+71,58,Condens 8700i W GC8700iW 35/50 C23,condens8700iwgc8700iw3550c23,label_title,,bosch_be_docfinder
+72,58,Condens 8700i W GC8700iW 35/50 C31,condens8700iwgc8700iw3550c31,label_title,,bosch_be_docfinder
+73,82,Condens 5300i WM GC5300iWM 24/100 S V2,condens5300iwmgc5300iwm24100sv2,label_title,,bosch_be_docfinder
+74,83,Condens 5300i WM GC5300iWM 24/210 SO V2,condens5300iwmgc5300iwm24210sov2,label_title,,bosch_be_docfinder
+75,81,Condens 5300i WM GC5300iWM 24/120 V2,condens5300iwmgc5300iwm24120v2,label_title,,bosch_be_docfinder
+76,173,Condens 5300i W GC5300iW 20/25 C 23,condens5300iwgc5300iw2025c23,label_title,,bosch_be_docfinder
+77,174,Condens 5300i W GC5300iW 25 P 23,condens5300iwgc5300iw25p23,label_title,,bosch_be_docfinder
+78,62,Condens 7000 WP GC7000WP 70 23,condens7000wpgc7000wp7023,label_title,,bosch_be_docfinder
+79,92,SUPRAPUR KBR 16,suprapurkbr16,label_title,,bosch_be_docfinder
+80,93,Suprapur KBR 30,suprapurkbr30,label_title,,bosch_be_docfinder
+81,177,SUPRAPUR KBR 42,suprapurkbr42,label_title,,bosch_be_docfinder
+82,95,Suprapur KSBR 16,suprapurksbr16,label_title,,bosch_be_docfinder
+83,96,SUPRAPUR KSBR 30,suprapurksbr30,label_title,,bosch_be_docfinder
+84,105,"Suprapur-O KUB 19-4 KUB-19, MX25, CW400",suprapurokub194kub19mx25cw400,label_title,,bosch_be_docfinder
+85,106,"Suprapur-O KUB 27-4 KUB-27, MX25, CW400",suprapurokub274kub27mx25cw400,label_title,,bosch_be_docfinder
+86,103,Suprapur-O KUB 19-3,suprapurokub193,label_title,,bosch_be_docfinder
+87,107,"Olio Condens 8000 F OC8000F 19 OC8000F-19, MX25, CW400",oliocondens8000foc8000f19oc8000f19mx25cw400,label_title,,bosch_be_docfinder
+88,108,"Olio Condens 8000 F OC8000F 27 OC8000F-27, MX25, CW400",oliocondens8000foc8000f27oc8000f27mx25cw400,label_title,,bosch_be_docfinder
+89,109,"Olio Condens 7000 F OC7000F 18 OC7000F-18, MX25, CW400",oliocondens7000foc7000f18oc7000f18mx25cw400,label_title,,bosch_be_docfinder
+90,110,"Olio Condens 7000 F OC7000F 22 OC7000F-22, MX25, CW400",oliocondens7000foc7000f22oc7000f22mx25cw400,label_title,,bosch_be_docfinder
+91,111,"Olio Condens 7000 F OC7000F 30 OC7000F-30, MX25, CW400",oliocondens7000foc7000f30oc7000f30mx25cw400,label_title,,bosch_be_docfinder
+92,112,"Olio Condens 7000 F OC7000F 35 OC7000F-35, MX25, CW400",oliocondens7000foc7000f35oc7000f35mx25cw400,label_title,,bosch_be_docfinder
+93,113,"Olio Condens 7000 F OC7000F 49 OC7000F-49, MX25, CW400",oliocondens7000foc7000f49oc7000f49mx25cw400,label_title,,bosch_be_docfinder
+94,114,Olio Condens 2500 F OC2500FT 25 BE,oliocondens2500foc2500ft25be,label_title,,bosch_be_docfinder
+95,115,Olio Condens 2500 F OC2500FT 32 BE,oliocondens2500foc2500ft32be,label_title,,bosch_be_docfinder

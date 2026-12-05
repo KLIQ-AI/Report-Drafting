@@ -1,0 +1,15 @@
+brand|series|model|fuel|forced_draught|kw_min|kw_max|page_url|note
+Weishaupt|WG5-40 (LowNOx)|WG5/1|gas|yes|12|50|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|page: "Gasgebläsebrenner der Baureihe W"
+Weishaupt|WG5-40 (LowNOx)|WG10/0|gas|yes|12|50|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|LowNOx table
+Weishaupt|WG5-40 (LowNOx)|WG10/1|gas|yes|25|110|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|LowNOx table
+Weishaupt|WG5-40 (LowNOx)|WG20/1|gas|yes|35|200|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|LowNOx table
+Weishaupt|WG5-40 (LowNOx)|WG30/1|gas|yes|40|350|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|LowNOx table
+Weishaupt|WG5-40 (LowNOx)|WG40/1|gas|yes|55|550|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|LowNOx table
+Weishaupt|WG5-40 (PLN premix)|WG40/2|gas|yes|60|600|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|PLN table
+Weishaupt|WG5-40 (PLN premix)|WG40/3|gas|yes|60|700|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|PLN table
+Weishaupt|WG5-40 (ZMI)|WG10/0 ZMI|gas|yes|1|60|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|ZMI extended-range table; page lists type as WG10/0 under ZMI heading
+Weishaupt|WG5-40 (ZMI)|WG10/1 ZMI|gas|yes|8|135|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|ZMI table; page lists type as WG10/1 under ZMI heading
+Weishaupt|WG5-40 (ZMI)|WG20/1 ZMI|gas|yes|14|235|https://www.weishaupt.de/produkte/brenner/kompaktbrenner-wg5-40-fuer-gas|ZMI table; page lists type as WG20/1 under ZMI heading
+Weishaupt|purflam|purflam (series)|oil||16.5|40|https://www.weishaupt.de/produkte/brenner|SERIES-LEVEL, overview page Leistungsklassen
+Weishaupt|WL5-40|WL5-40 (series)|oil||16.5|570|https://www.weishaupt.de/produkte/brenner|SERIES-LEVEL, overview page
+Weishaupt|WGL30-40|WGL30-40 (series)|dual||70|550|https://www.weishaupt.de/produkte/brenner|SERIES-LEVEL, page: "für Gas und Öl"

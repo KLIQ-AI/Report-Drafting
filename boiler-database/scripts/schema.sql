@@ -20,11 +20,12 @@ CREATE TABLE IF NOT EXISTS boiler_models (
   id                     INTEGER PRIMARY KEY,
   brand                  TEXT NOT NULL,
   brand_group            TEXT,             -- Vaillant Group, BDR Thermea, Bosch, Ariston Group, ...
+  series                 TEXT,             -- commercial family, e.g. 'Cerapur 4', 'ecoTEC plus'
   model_name             TEXT NOT NULL,
   model_name_norm        TEXT NOT NULL,    -- lowercase, no spaces/punctuation, used for dedup + matching
   category               TEXT,             -- combi | system | heat_only | unknown
   condensing             TEXT,             -- yes | no | unknown
-  fuel                   TEXT,             -- natural_gas | lpg | heating_oil | multi | unknown
+  fuel                   TEXT,             -- natural_gas | lpg | gas_unspecified | heating_oil | multi | unknown
   gas_category           TEXT,             -- as on plate, e.g. I2E+, II2E+3P
   appliance_types        TEXT,             -- JSON array per NBN CR 1749, e.g. ["B23","C13","C33"]
   burner_type            TEXT,             -- atmospheric_non_premix_GI | premix_GI | fan_burner_GII | unknown
