@@ -18,6 +18,11 @@ Exports (CSV/JSON per table) will be written to `data/export/` from Phase 1 on.
 | category | `combi` \| `system` \| `heat_only` \| `unknown` |
 | condensing | `yes` \| `no` \| `unknown` |
 | fuel | `natural_gas` \| `lpg` \| `gas_unspecified` (source or model name says gas, not which; see scripts/mark_gas.py) \| `heating_oil` \| `multi` \| `unknown` |
+| fuel_derived | Only where `fuel` is empty. Same values plus `electric`. Set by `scripts/label_fuel.py` from a sourced series rule (`data/rules/series_fuel_rules.csv`, each rule with URL, quote, date, method fetched/web_search) or the efficiency rule. Never overrides `fuel`. |
+| fuel_derived_rule | Which rule produced `fuel_derived`. |
+| energy_carrier | `combustion` \| `electric`. Efficiency rule (EU 811/2013): seasonal efficiency ≤ 50 % = electric (rated with primary energy factor 2.5), ≥ 70 % = fuel-fired. Nothing in EPREL boiler data falls between 42 and 69 %. |
+| fuel_label | Display label: `gas (source)`, `gas (model name)`, `gas (series source)`, `oil (source)`, `oil (series source)`, `electric (efficiency rule)`, `electric (series source)`, `gas or oil (fuel not yet known)`, `unknown`. |
+| maintenance_flanders | Legal maintenance duty in Flanders from fuel family (vlaanderen.be): gas `mandatory_2y`; oil `mandatory_1y` (≥ 20 kW), `not_mandatory_oil_below_20kw`, `mandatory_1y_if_20kw` (output unknown); electric `not_mandatory_electric`; combustion with unknown fuel `mandatory_interval_by_fuel`; else `unknown`. |
 | gas_category | as printed, e.g. `I2E+`, `II2E+3P` (BE: 2E+ = G20 20 mbar / G25 25 mbar; 3P = propane 37 mbar) |
 | appliance_types | JSON array per NBN CR 1749 / CEN/TR 1749: `B11`, `B11BS`, `B23`, `B23P`, `C13`, `C33`, `C43`, `C53`, `C63`, `C83`, `C93`... all that apply |
 | burner_type | `atmospheric_non_premix_GI` \| `premix_GI` \| `fan_burner_GII` \| `unknown` |

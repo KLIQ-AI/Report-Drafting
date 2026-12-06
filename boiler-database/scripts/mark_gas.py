@@ -2,8 +2,9 @@
 
 Only fills empty `fuel`. Never sets oil or electric. Never infers from brand, series or efficiency.
 Rules (whole-word tests, so 'PEGASUS' does not count):
-  lpg      : LPG, propane/propaan, Flüssiggas/Fluessiggas, butane
-  natural_gas : aardgas, Erdgas, E-Gas, LL-Gas, G20/G25 written in the name
+  lpg      : LPG, GPL, propane/propaan, Flüssiggas/Fluessiggas, butane, G30/G31 (test gases)
+  natural_gas : aardgas, Erdgas, metano, NG, E-Gas, LL-Gas, G20/G25/G27 written in the name
+  (electric-range models, seasonal efficiency <= 50 %, are skipped)
   gas_unspecified : a word that is or ends in 'gas'/'gaz' (Gas 120 Ace, TopGas, ecoGAS, TERMGAS, Gas-Brennwert)
 Provenance points at the source and URL the model name came from, with note 'fuel stated in model name'.
     scripts/.venv/bin/python -I scripts/mark_gas.py [--dry-run]
@@ -15,8 +16,8 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LPG = re.compile(r"(?<![a-z])(lpg|propane?|propaan|fl(ü|ue|u)ssiggas|butane?)(?![a-z])", re.I)
-NAT = re.compile(r"(?<![a-z])(aardgas|erdgas|e-gas|ll-gas|g20|g25)(?![a-z0-9])", re.I)
+LPG = re.compile(r"(?<![a-z])(lpg|gpl|propane?|propaan|fl(ü|ue|u)ssiggas|butane?|g30|g31)(?![a-z0-9])", re.I)
+NAT = re.compile(r"(?<![a-z])(aardgas|erdgas|e-gas|ll-gas|metano|ng|g20|g25|g27)(?![a-z0-9])", re.I)
 GAS = re.compile(r"[a-zäöü]*ga[sz](?![a-z])", re.I)  # word ending in gas/gaz; 'pegasus' fails (letters follow)
 
 
@@ -35,7 +36,7 @@ def main():
     dry = "--dry-run" in sys.argv
     db = sqlite3.connect(ROOT / "data" / "boilers.sqlite")
     n = {}
-    for mid, name in db.execute("select id, model_name from boiler_models where fuel is null").fetchall():
+    for mid, name in db.execute("select id, model_name from boiler_models where fuel is null and (seasonal_efficiency_pct is null or seasonal_efficiency_pct > 50)").fetchall():
         fuel, word = classify(name)
         if not fuel:
             continue

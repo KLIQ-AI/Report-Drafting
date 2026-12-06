@@ -259,11 +259,11 @@
   "coverage": "all brands placing on EU market | 2017-today (voluntary earlier)",
   "access_method": "api (key required)",
   "robots_status": "unchecked",
-  "terms_status": "key_required",
+  "terms_status": "ok",
   "robots_checked_at": null,
   "terms_checked_at": null,
   "last_run": "2026-12-05",
-  "notes": "Key requested via form; terms PDF at ec.europa.eu/assets/move-ener/eprel/EPREL Public/Public API Term and Conditions/API_TERMS_AND_CONDITIONS_EN.pdf. Product group code 'spaceheaters' (covers boilers and combination heaters). STOP until key arrives."
+  "notes": "Key requested via form; terms PDF at ec.europa.eu/assets/move-ener/eprel/EPREL Public/Public API Term and Conditions/API_TERMS_AND_CONDITIONS_EN.pdf. Product group code 'spaceheaters' (covers boilers and combination heaters). STOP until key arrives. | [2026-12-05] API key received 2026-12-05 (stored only on the Mac mini, never in git). Key letter terms: key only for endpoints returning >1 model; header X-API-KEY; server-side; 5 req/s limit; cache all data; do not disclose key; EPREL may monitor/suspend. Loader: scripts/eprel_load.py. Not run from cloud session (no network to eprel; user declined storing key as session secret)."
  },
  {
   "id": "eprel_terms",
@@ -292,6 +292,20 @@
   "terms_checked_at": null,
   "last_run": null,
   "notes": "Do NOT scrape the website; use API with key. Use only to spot-check single records."
+ },
+ {
+  "id": "eu_reg_811_2013",
+  "name": "Commission Delegated Regulation (EU) 811/2013 (energy labelling of space heaters)",
+  "url": "https://eur-lex.europa.eu/eli/reg_del/2013/811/oj",
+  "layer": "eprel",
+  "coverage": "all | 2015-",
+  "access_method": "html",
+  "robots_status": "allowed",
+  "terms_status": "ok",
+  "robots_checked_at": null,
+  "terms_checked_at": null,
+  "last_run": null,
+  "notes": "Electric boilers are rated with primary energy conversion coefficient CC=2.5, so their seasonal efficiency is about 30-41 pct; fuel-fired boilers 75-94 pct. Basis of the efficiency rule."
  },
  {
   "id": "facq",
@@ -334,6 +348,20 @@
   "terms_checked_at": null,
   "last_run": null,
   "notes": "Design only in Phase 0"
+ },
+ {
+  "id": "flanders_maintenance",
+  "name": "Vlaanderen.be: mandatory maintenance of heating installations",
+  "url": "https://www.vlaanderen.be/verplicht-onderhoud-van-uw-cv-installatie-centrale-verwarming",
+  "layer": "market_evidence",
+  "coverage": "- | current",
+  "access_method": "html",
+  "robots_status": "allowed",
+  "terms_status": "ok",
+  "robots_checked_at": null,
+  "terms_checked_at": null,
+  "last_run": null,
+  "notes": "Gas: every 2 years. Liquid fuel from 20 kW: every year. Electric heaters: not mandatory (https://www.vlaanderen.be/onderhoud-van-kachels-haarden-geisers-doorstromers-elektrische-verwarmingstoestellen)."
  },
  {
   "id": "gas_be_cerga",
@@ -460,6 +488,20 @@
   "terms_checked_at": null,
   "last_run": null,
   "notes": "Vaillant Group; check whether BE site exists or redirects to bulex.be | [2026-12-05] HTTP 503 on robots.txt twice. Retry later."
+ },
+ {
+  "id": "series_fuel_rules",
+  "name": "Series-level fuel statements (one URL per rule in data/rules/series_fuel_rules.csv)",
+  "url": "data/rules/series_fuel_rules.csv",
+  "layer": "manufacturer",
+  "coverage": "multiple | -",
+  "access_method": "html/pdf + web search",
+  "robots_status": "allowed",
+  "terms_status": "ok",
+  "robots_checked_at": null,
+  "terms_checked_at": null,
+  "last_run": null,
+  "notes": "Each rule has its own URL, quote, date and method (fetched | web_search). web_search = seen in search results, not fetched."
  },
  {
   "id": "vaillant_be",

@@ -26,6 +26,12 @@ CREATE TABLE IF NOT EXISTS boiler_models (
   category               TEXT,             -- combi | system | heat_only | unknown
   condensing             TEXT,             -- yes | no | unknown
   fuel                   TEXT,             -- natural_gas | lpg | gas_unspecified | heating_oil | multi | unknown
+  fuel_derived           TEXT,             -- set by scripts/label_fuel.py where fuel is empty: natural_gas | lpg | gas_unspecified | heating_oil | electric
+  fuel_derived_rule      TEXT,             -- series rule n (URL in data/rules/series_fuel_rules.csv) or the efficiency rule
+  fuel_label             TEXT,             -- display label, e.g. 'gas (series source)', 'gas or oil (fuel not yet known)'
+  energy_carrier         TEXT,             -- combustion | electric
+  energy_carrier_rule    TEXT,
+  maintenance_flanders   TEXT,             -- mandatory_2y | mandatory_1y | mandatory_1y_if_20kw | not_mandatory_oil_below_20kw | mandatory_interval_by_fuel | not_mandatory_electric | unknown
   gas_category           TEXT,             -- as on plate, e.g. I2E+, II2E+3P
   appliance_types        TEXT,             -- JSON array per NBN CR 1749, e.g. ["B23","C13","C33"]
   burner_type            TEXT,             -- atmospheric_non_premix_GI | premix_GI | fan_burner_GII | unknown

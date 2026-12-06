@@ -31,3 +31,11 @@
 - New scripts/mark_gas.py fills empty `fuel` only where the model name states gas: LPG/propane/propaan/Flüssiggas → `lpg`; aardgas/Erdgas/E-Gas/LL-Gas/G20 → `natural_gas`; a word that is or ends in gas (Gas 120, ecoGAS, TopGas, TERMGAS) → `gas_unspecified`. Whole-word tests ('PEGASUS' excluded). Provenance points to the model name's own source with note "fuel stated in model name".
 - +115 models (37 natural_gas, 14 lpg, 64 gas_unspecified). Totals: 237 gas-marked, 24 heating_oil (kept: stated on BE manufacturer pages; no new oil/electric added), 7,150 unknown.
 - Most EPREL boilers stay without fuel: EPREL does not publish it. Next gas evidence: typeplate gas category (I2E+, II2E+3P) from field photos and manuals.
+
+## 2026-12-06: every model labelled (Vincent: "put everything in the list, but label them correctly")
+- Flanders check (vlaanderen.be): maintenance is mandatory for gas (every 2 years) and oil from 20 kW (yearly); electric heaters have no maintenance duty. Heat pumps: only an F-gas leak check above 5 t CO2-eq.
+- New columns: energy_carrier, fuel_derived (+rule), fuel_label, maintenance_flanders. Script scripts/label_fuel.py; rules in data/rules/series_fuel_rules.csv (26 rules, each with URL, quote, date and method fetched / web_search).
+- Efficiency rule (EU 811/2013): seasonal efficiency <= 50 % = electric, >= 70 % = fuel-fired. Clean gap 42-69 % in the data.
+- mark_gas.py extended: GPL, metano, NG, G27, G30/G31 in model names (+75).
+- Result: 1,365 gas, 164 oil, 550 electric, 5,324 fuel-fired but gas/oil not yet known, 8 unknown. About 3,100 of the 5,324 are EPREL entries named only by an article number (Bosch, Buderus, Junkers, Worcester, Riello, Beretta, Atlantic...).
+- Research agents: web-fetch agents cannot search, so URLs were found by web search first. Not used (terms): viessmann.*, vaillant.be, remeha.be.
